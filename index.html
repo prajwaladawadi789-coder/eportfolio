@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Full Stack Development | CET138 — Prajwala</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">Prajwala</a>
+  <ul class="nav-links">
+    <li><a href="index.html">About</a></li>
+    <li><a href="fullstack.html" class="active">Full Stack</a></li>
+    <li><a href="html.html">HTML</a></li>
+    <li><a href="css.html">CSS</a></li>
+    <li><a href="bootstrap.html">Bootstrap</a></li>
+    <li><a href="javascript.html">JavaScript</a></li>
+  </ul>
+  <span class="nav-badge">CET138 Portfolio</span>
+  <button class="nav-hamburger" id="navHam" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<ul class="nav-mobile" id="navMobile">
+  <li><a href="index.html">About</a></li>
+  <li><a href="fullstack.html" class="active">Full Stack</a></li>
+  <li><a href="html.html">HTML</a></li>
+  <li><a href="css.html">CSS</a></li>
+  <li><a href="bootstrap.html">Bootstrap</a></li>
+  <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO SECTION ============ -->
+<section class="hero-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <div class="hero-eyebrow"><span>[</span> CET138 Full Stack Development · Assignment 1 <span>]</span></div>
+        <h1 class="hero-title">Full Stack <span class="hero-title-gradient">ePortfolio</span></h1>
+        <h2 class="hero-subtitle">Prajwala Dawadi</h2>
+        <p class="hero-description">A comprehensive showcase of modern web development — HTML5, CSS3, Bootstrap 5, and JavaScript ES6+ — built from scratch with 30+ working interactive demos.</p>
+        <div class="hero-buttons">
+          <a href="#topics" class="btn-primary-custom"><i class="fas fa-arrow-down"></i> Explore Topics</a>
+          <a href="javascript.html" class="btn-outline-custom"><i class="fas fa-play"></i> Live Demos</a>
+        </div>
+      </div>
+      <div class="col-lg-5 mt-4 mt-lg-0">
+        <div class="code-window">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span>portfolio.js</span></div>
+          <pre class="code-content">
+<span class="keyword">const</span> developer = {
+  name: <span class="string">'Prajwala Dawadi'</span>,
+  role: <span class="string">'Full Stack Developer'</span>,
+  stack: [<span class="string">'HTML5'</span>, <span class="string">'CSS3'</span>, <span class="string">'Bootstrap'</span>, <span class="string">'JS'</span>]
+};
+
+<span class="keyword">class</span> <span class="class-name">FullStackPortfolio</span> {
+  <span class="function">constructor</span>() {
+    <span class="keyword">this</span>.topics = 5;
+    <span class="keyword">this</span>.demos = 30;
+  }
+}</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROFILE SECTION ============ -->
+<section style="padding: 2rem 0;">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center">
+        <img src="image.png" alt="Profile" class="profile-image" style="width: 100%;">
+      </div>
+      <div class="col-md-8">
+        <div class="section-header text-start">
+          <span class="section-badge">WELCOME TO MY EPORTFOLIO</span>
+          <h2 class="section-title">Prajwala <em>Dawadi</em></h2>
+        </div>
+        <p style="color:var(--text2);line-height:1.8;">Hi, It's me Prajwala Dawadi. I am currently studying Bsc.IT at ISMT College. I made this website to show what I can do with web development. I wanted to be creative and use the web development tools. So I used HTML, CSS, JavaScript, and Bootstrap to make web pages that look good on any device.</p>
+        <div class="about-tags"><span>🌐 Web Development</span><span>🎨 UI/UX Design</span><span>💡 Problem Solving</span><span>📚 Continuous Learning</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS SECTION ============ -->
+<section class="stats-section" style="padding: 2rem 0;">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-3"><div class="stat-card"><i class="fas fa-layer-group"></i><h3>5</h3><p>Core Topics</p></div></div>
+      <div class="col-md-3"><div class="stat-card"><i class="fas fa-laptop-code"></i><h3>30+</h3><p>Live Demos</p></div></div>
+      <div class="col-md-3"><div class="stat-card"><i class="fas fa-mobile-alt"></i><h3>100%</h3><p>Responsive</p></div></div>
+      <div class="col-md-3"><div class="stat-card"><i class="fas fa-file-code"></i><h3>6</h3><p>HTML Pages</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOPICS SECTION ============ -->
+<section id="topics" class="topics-section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-badge">Portfolio</span>
+      <h2 class="section-title">Five Topics, <em>One Portfolio</em></h2>
+      <p class="section-subtitle">Each section dives deep with working examples, annotated code, and interactive demos.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <a href="fullstack.html" class="topic-card">
+          <div class="topic-icon"><i class="fas fa-globe"></i></div>
+          <h3>Full Stack Dev</h3>
+          <p>Frontend + backend + databases. REST APIs, MERN stack, Git workflow.</p>
+          <div class="topic-tags"><span>MERN</span><span>REST</span><span>Node.js</span></div>
+          <div class="topic-arrow">Explore →</div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="html.html" class="topic-card">
+          <div class="topic-icon"><i class="fab fa-html5"></i></div>
+          <h3>HTML5</h3>
+          <p>Semantic markup, forms validation, Web Storage API, Canvas drawing.</p>
+          <div class="topic-tags"><span>Semantic</span><span>Canvas</span><span>Storage</span></div>
+          <div class="topic-arrow">View Demos →</div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="css.html" class="topic-card">
+          <div class="topic-icon"><i class="fab fa-css3-alt"></i></div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations, transforms, gradients, glassmorphism.</p>
+          <div class="topic-tags"><span>Flexbox</span><span>Grid</span><span>Animations</span></div>
+          <div class="topic-arrow">Explore →</div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="bootstrap.html" class="topic-card">
+          <div class="topic-icon"><i class="fab fa-bootstrap"></i></div>
+          <h3>Bootstrap 5</h3>
+          <p>12-column grid, modals, carousels, toasts, utility classes.</p>
+          <div class="topic-tags"><span>Grid</span><span>Components</span><span>Utilities</span></div>
+          <div class="topic-arrow">See Components →</div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="javascript.html" class="topic-card">
+          <div class="topic-icon"><i class="fab fa-js"></i></div>
+          <h3>JavaScript ES6+</h3>
+          <p>DOM manipulation, async/await, Fetch API, To-Do app, Calculator.</p>
+          <div class="topic-tags"><span>ES6+</span><span>Async</span><span>DOM</span></div>
+          <div class="topic-arrow">Try Live →</div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <div class="topic-card">
+          <div class="topic-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Integration</h3>
+          <p>How HTML, CSS, Bootstrap, and JavaScript work together.</p>
+          <div class="topic-tags"><span>Semantic</span><span>Responsive</span><span>Interactive</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH STACK SECTION ============ -->
+<section class="tech-stack-section" style="padding: 3rem 0;">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-badge">Technologies</span>
+      <h2 class="section-title">My <em>Tech Stack</em></h2>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-item"><i class="fab fa-html5"></i><h4>HTML5</h4><p>Semantic Markup</p></div>
+      <div class="tech-item"><i class="fab fa-css3-alt"></i><h4>CSS3</h4><p>Flexbox & Grid</p></div>
+      <div class="tech-item"><i class="fab fa-js"></i><h4>JavaScript</h4><p>ES6+ Features</p></div>
+      <div class="tech-item"><i class="fab fa-bootstrap"></i><h4>Bootstrap</h4><p>Responsive Design</p></div>
+      <div class="tech-item"><i class="fab fa-react"></i><h4>React</h4><p>Frontend Library</p></div>
+      <div class="tech-item"><i class="fab fa-node-js"></i><h4>Node.js</h4><p>Backend Runtime</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-logo">Prajwala<span>.</span></div>
+    <p>© 2026 Prajwala Dawadi — CET138 Full Stack Development | Assignment 1</p>
+    <p>Built with HTML5, CSS3, Bootstrap 5 & JavaScript | 30+ Interactive Demos</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+<a href="#" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
